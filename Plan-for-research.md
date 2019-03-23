@@ -12,6 +12,8 @@
 * https://github.com/cirosantilli/linux-kernel-module-cheat
 * http://linuxseekernel.blogspot.com/2015/08/linux-kernel-module-programming.html
 * https://pete.akeo.ie/2011/08/writing-linux-device-driver-for-kernels.html
-* 
+* https://sysplay.github.io/books/LinuxDrivers/book/Content/Part04.html
+* https://github.com/starnight/DriverPractice
+* https://github.com/0xAX/linux-insides
 
 # 3. Linux Programming
